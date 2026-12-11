@@ -74,6 +74,12 @@ const projects: Project[] = [
       </>
     ),
   },
+  {
+    name: "kernel-truth",
+    href: "https://github.com/ramos-99/kernel-truth-skill",
+    stack: ["C", "eBPF", "QEMU"],
+    body: "Test cases that measure how often coding agents write wrong Linux kernel facts, checked on real kernels in VMs, plus a Claude skill that cuts those errors.",
+  },
 ];
 
 export default function Home() {
