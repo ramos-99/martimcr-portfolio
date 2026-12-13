@@ -113,7 +113,7 @@ export default function Home() {
   }, []);
 
   return (
-    <div className="relative flex h-[100dvh] w-full flex-col overflow-y-auto bg-ink selection:bg-jade/25 selection:text-paper">
+    <div className="relative flex min-h-[100dvh] w-full flex-col bg-ink selection:bg-jade/25 selection:text-paper">
       {/* Carbon Texture Overlay */}
       <div className="fixed inset-0 z-0 opacity-20 pointer-events-none bg-carbon mix-blend-overlay"></div>
 
@@ -124,10 +124,10 @@ export default function Home() {
       <KernelVisualizer />
 
       {/* Main Layout */}
-      <div className="relative z-10 flex h-full flex-grow flex-col lg:flex-row max-w-7xl mx-auto w-full px-6 lg:px-12 py-12 lg:py-0 pointer-events-auto">
+      <div className="relative z-10 flex flex-grow flex-col lg:flex-row lg:items-start max-w-7xl mx-auto w-full px-6 lg:px-12 py-12 lg:py-0 pointer-events-auto">
 
         {/* Left Column (Identity) - 40% on Desktop */}
-        <div className="flex flex-col justify-center lg:w-[40%] lg:h-screen space-y-8 lg:pt-0">
+        <div className="flex flex-col justify-center lg:w-[40%] lg:sticky lg:top-0 lg:h-screen space-y-8 lg:pt-0">
           <motion.div
             initial={{ opacity: 0, y: 16 }}
             animate={{ opacity: 1, y: 0 }}
@@ -230,7 +230,7 @@ export default function Home() {
         </div>
 
         {/* Right Column (Work) - 60% on Desktop */}
-        <div className="relative flex flex-col justify-center lg:items-end lg:w-[60%] lg:h-screen pb-24 lg:pb-0 mt-16 lg:mt-0 space-y-12">
+        <div className="relative flex flex-col lg:items-end lg:w-[60%] pb-24 lg:py-24 mt-16 lg:mt-0 space-y-12">
 
           <motion.div
             initial={{ opacity: 0, y: 16 }}
