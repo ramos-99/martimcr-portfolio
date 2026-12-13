@@ -28,22 +28,24 @@ const projects: Project[] = [
     },
   },
   {
-    name: "Workflow automation",
-    href: "https://rqsystems.pt",
-    stack: ["n8n", "Outlook Manifest", "MS Graph API", "Docker", "Claude API"],
+    name: "kernel-truth",
+    href: "https://github.com/ramos-99/kernel-truth",
+    stack: ["Shell", "C", "QEMU"],
     body: (
       <>
-        Outlook add-in that sorts project emails with an LLM and archives them to
-        Dropbox, in use at a 30-person firm. Built at{" "}
+        Claude Code plugin that has coding agents check Linux kernel facts in
+        the kernel source and test their code on several kernels in QEMU, without
+        root. On five tasks from merged PRs it passed 12 of 15 runs, against 7 of
+        15 without it. Cases and method:{" "}
         <a
-          href="https://rqsystems.pt"
+          href="https://github.com/ramos-99/kernel-truth-eval"
           target="_blank"
           rel="noopener noreferrer"
           className="relative z-10 text-paper underline decoration-rule underline-offset-4 transition-colors hover:text-jade hover:decoration-jade"
         >
-          RQ Systems
+          kernel-truth-eval
         </a>
-        , where I work as a self-employed automation engineer.
+        .
       </>
     ),
   },
@@ -75,24 +77,22 @@ const projects: Project[] = [
     ),
   },
   {
-    name: "kernel-truth",
-    href: "https://github.com/ramos-99/kernel-truth",
-    stack: ["Shell", "C", "QEMU"],
+    name: "Workflow automation",
+    href: "https://rqsystems.pt",
+    stack: ["n8n", "Outlook Manifest", "MS Graph API", "Docker", "Claude API"],
     body: (
       <>
-        Claude Code plugin that has coding agents check Linux kernel facts in
-        the kernel source and test their code on several kernels in QEMU, without
-        root. On five tasks from merged PRs it passed 12 of 15 runs, against 7 of
-        15 without it. Cases and method:{" "}
+        Outlook add-in that sorts project emails with an LLM and archives them to
+        Dropbox, in use at a 30-person firm. Built at{" "}
         <a
-          href="https://github.com/ramos-99/kernel-truth-eval"
+          href="https://rqsystems.pt"
           target="_blank"
           rel="noopener noreferrer"
           className="relative z-10 text-paper underline decoration-rule underline-offset-4 transition-colors hover:text-jade hover:decoration-jade"
         >
-          kernel-truth-eval
+          RQ Systems
         </a>
-        .
+        , where I work as a self-employed automation engineer.
       </>
     ),
   },
@@ -171,6 +171,12 @@ export default function Home() {
             {/* Bio */}
             <p className="text-mute max-w-lg text-lg sm:text-xl leading-relaxed text-center sm:text-left mx-auto sm:mx-0">
               I&apos;m interested in <span className="text-paper">Linux internals</span>, <span className="text-paper">systems programming</span> and <span className="text-paper">automation</span>, and in using <span className="text-paper">eBPF</span> to measure and tune low-level and <span className="text-paper">AI</span> infrastructure.
+            </p>
+
+            {/* Now */}
+            <p className="font-mono text-sm text-mute text-center sm:text-left">
+              <span className="mr-2 inline-block h-2 w-2 rounded-full bg-jade align-middle"></span>
+              Looking for a summer 2027 internship in systems or infrastructure.
             </p>
 
             {/* Socials (Desktop Only) */}
