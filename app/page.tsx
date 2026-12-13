@@ -43,7 +43,7 @@ const projects: Project[] = [
         >
           RQ Systems
         </a>
-        , the automation studio I co-founded.
+        , where I work as a self-employed automation engineer.
       </>
     ),
   },
