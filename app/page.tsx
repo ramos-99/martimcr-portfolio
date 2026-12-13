@@ -19,7 +19,7 @@ const projects: Project[] = [
     name: "truetop",
     href: "https://github.com/ramos-99/truetop",
     stack: ["Rust", "eBPF", "Aya"],
-    body: "eBPF-based system monitor in Rust. Kernel hooks only, no procfs polling.",
+    body: "Per-process system monitor in Rust that reads CPU and I/O wait from eBPF tracepoints instead of parsing /proc. At about 7,000 processes it uses 1.3% of a core, against 33.6% for htop.",
     demo: {
       src: "/demo.gif",
       alt: "truetop running in a terminal",
@@ -28,13 +28,13 @@ const projects: Project[] = [
     },
   },
   {
-    name: "Workflow Automation",
+    name: "Workflow automation",
     href: "https://rqsystems.pt",
     stack: ["n8n", "Outlook Manifest", "MS Graph API", "Docker", "Claude API"],
     body: (
       <>
-        Custom Outlook add-in with LLM-based email triage and Dropbox archiving,
-        architected at{" "}
+        Outlook add-in that sorts project emails with an LLM and archives them to
+        Dropbox, in use at a 30-person firm. Built at{" "}
         <a
           href="https://rqsystems.pt"
           target="_blank"
@@ -76,9 +76,25 @@ const projects: Project[] = [
   },
   {
     name: "kernel-truth",
-    href: "https://github.com/ramos-99/kernel-truth-skill",
-    stack: ["C", "eBPF", "QEMU"],
-    body: "Test cases that measure how often coding agents write wrong Linux kernel facts, checked on real kernels in VMs, plus a Claude skill that cuts those errors.",
+    href: "https://github.com/ramos-99/kernel-truth",
+    stack: ["Shell", "C", "QEMU"],
+    body: (
+      <>
+        Claude Code plugin that has coding agents check Linux kernel facts in
+        the kernel source and test their code on several kernels in QEMU, without
+        root. On five tasks from merged PRs it passed 12 of 15 runs, against 7 of
+        15 without it. Cases and method:{" "}
+        <a
+          href="https://github.com/ramos-99/kernel-truth-eval"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="relative z-10 text-paper underline decoration-rule underline-offset-4 transition-colors hover:text-jade hover:decoration-jade"
+        >
+          kernel-truth-eval
+        </a>
+        .
+      </>
+    ),
   },
 ];
 
@@ -154,7 +170,7 @@ export default function Home() {
 
             {/* Bio */}
             <p className="text-mute max-w-lg text-lg sm:text-xl leading-relaxed text-center sm:text-left mx-auto sm:mx-0">
-              My technical interests span <span className="text-paper">Linux internals</span>, <span className="text-paper">systems programming</span>, and <span className="text-paper">automation</span>. I am particularly drawn to the intersection of low-level kernel instrumentation and <span className="text-paper">AI</span>, specifically how <span className="text-paper">eBPF</span> can inform and optimise low-level and AI infrastructure.
+              I&apos;m interested in <span className="text-paper">Linux internals</span>, <span className="text-paper">systems programming</span> and <span className="text-paper">automation</span>, and in using <span className="text-paper">eBPF</span> to measure and tune low-level and <span className="text-paper">AI</span> infrastructure.
             </p>
 
             {/* Socials (Desktop Only) */}
