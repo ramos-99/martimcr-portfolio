@@ -173,14 +173,8 @@ export default function Home() {
               I&apos;m interested in <span className="text-paper">Linux internals</span>, <span className="text-paper">systems programming</span> and <span className="text-paper">automation</span>, and in using <span className="text-paper">eBPF</span> to measure and tune low-level and <span className="text-paper">AI</span> infrastructure.
             </p>
 
-            {/* Now */}
-            <p className="font-mono text-sm text-mute text-center sm:text-left">
-              <span className="mr-2 inline-block h-2 w-2 rounded-full bg-jade align-middle"></span>
-              Looking for a summer 2027 internship in systems or infrastructure.
-            </p>
-
-            {/* Socials (Desktop Only) */}
-            <div className="hidden lg:flex flex-col gap-4 pt-4">
+            {/* Socials */}
+            <div className="flex flex-col items-center sm:items-start gap-4 pt-4">
               <div className="flex items-center gap-10">
                 <a
                   href="https://github.com/ramos-99"
@@ -292,54 +286,8 @@ export default function Home() {
             </ol>
           </motion.div>
 
-          {/* Socials & Stack (Mobile Only) */}
-          <div className="flex flex-col items-center gap-8 lg:hidden">
-            <div className="flex items-center gap-10">
-              <a
-                href="https://github.com/ramos-99"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="text-mute transition-colors hover:text-jade"
-                aria-label="GitHub"
-              >
-                <Github size={26} />
-              </a>
-              <a
-                href="https://www.linkedin.com/in/martim-c-ramos"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="text-mute transition-colors hover:text-jade"
-                aria-label="LinkedIn"
-              >
-                <Linkedin size={26} />
-              </a>
-              <a
-                href="mailto:m@martimcr.com"
-                className="text-mute transition-colors hover:text-jade"
-                aria-label="Email"
-              >
-                <Mail size={26} />
-              </a>
-            </div>
-
-            <div className="flex flex-col items-center gap-5">
-              <a
-                href="mailto:m@martimcr.com"
-                className="font-mono text-sm text-faint transition-colors hover:text-jade"
-              >
-                m@martimcr.com
-              </a>
-              <a
-                href="/Martim_Ramos_CV.pdf"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="inline-flex items-center gap-2 rounded border border-rule px-3 py-1.5 font-mono text-xs uppercase tracking-wider text-mute transition-colors hover:border-jade hover:text-jade"
-              >
-                <FileText size={13} />
-                Resume
-              </a>
-            </div>
-
+          {/* Stack (Mobile Only) */}
+          <div className="flex flex-col items-center lg:hidden">
             <div className="text-xs font-mono text-faint tracking-widest uppercase">
               C · Rust · eBPF · Linux
             </div>
